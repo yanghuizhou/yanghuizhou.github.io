@@ -1,0 +1,228 @@
+---
+layout: null
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huizhou (Jack) Yang</title>
+  <link rel="canonical" href="https://yanghuizhou1122.github.io/">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #182829;
+      --muted: #475a59;
+      --accent: #07655b;
+      --line: #dbe5e1;
+      --wash: #f0f7f4;
+      --news-date: #a13e55;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: #fff;
+      line-height: 1.6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { color: #103e37; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-weight: 700; line-height: 1.15; }
+    h1 { font-size: clamp(2.35rem, 5vw, 3.75rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.85rem, 3vw, 2.35rem); letter-spacing: -.03em; }
+    h3 { font-size: 1.16rem; line-height: 1.32; }
+    ul { padding: 0; margin: 0; list-style: none; }
+    .shell { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .masthead { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-size: 1.2rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    nav a { color: var(--muted); font-size: 1rem; font-weight: 600; text-decoration: none; }
+    nav a[aria-current] { color: var(--accent); text-decoration: underline; }
+    main { padding-block: 54px 64px; }
+    .intro { display: grid; grid-template-columns: 232px minmax(0, 1fr); align-items: start; gap: 48px; }
+    .affiliation { margin-top: 12px; color: var(--muted); font-size: 1.06rem; }
+    .affiliation a { color: inherit; }
+    .about { margin-top: 21px; }
+    .about h2, .interests h2 { font-size: 1.2rem; line-height: 1.35; letter-spacing: 0; margin-bottom: 10px; }
+    .bio { max-width: 68ch; font-size: 1.125rem; line-height: 1.65; }
+    .bio + .bio { margin-top: 9px; }
+    .award { margin-top: 19px; border-left: 2px solid var(--accent); padding-left: 12px; color: var(--muted); font-size: 1rem; }
+    .award a { font-weight: 650; }
+    .interests { margin-top: 29px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tags li { padding: 4px 11px; border: 1px solid var(--line); border-radius: 4px; background: var(--wash); color: #244842; font-size: .9rem; }
+    .profile { margin: 0; }
+    .portrait-frame { position: relative; aspect-ratio: 6 / 7; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--wash); }
+    .portrait { position: absolute; display: block; width: 155%; height: auto; left: 59%; top: -18%; transform: translateX(-50%); }
+    .contacts { display: grid; gap: 5px; padding-top: 14px; font-size: .96rem; }
+    .contacts li { display: grid; grid-template-columns: 1.1rem minmax(0, 1fr); align-items: baseline; gap: 8px; }
+    .contacts i { text-align: center; color: var(--muted); font-size: .85em; }
+    .contacts a { color: inherit; width: fit-content; text-decoration: none; }
+    .contacts a:hover { text-decoration: underline; }
+    .section { margin-top: 44px; border-top: 1px solid var(--line); padding-top: 25px; }
+    .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 17px; }
+    .section-heading > a { font-size: .98rem; }
+    .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .card img { display: block; width: 100%; height: 156px; object-fit: contain; padding: 10px; background: #f5f8f7; border-bottom: 1px solid var(--line); }
+    .card div { padding: 15px 16px 17px; }
+    .card h3 a { color: var(--ink); text-decoration: none; }
+    .card h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .card p { margin-top: 7px; color: var(--muted); font-size: 1rem; }
+    .current { max-width: 76ch; }
+    .current li { padding-block: 14px; border-bottom: 1px solid var(--line); }
+    .current li:first-child { padding-top: 0; }
+    .current p { margin-top: 5px; color: var(--muted); font-size: 1.06rem; }
+    .news li { display: grid; grid-template-columns: 6rem 1fr; gap: 10px; padding-block: 9px; border-bottom: 1px solid var(--line); font-size: 1rem; }
+    .news time { color: var(--news-date); font-weight: 700; font-variant-numeric: tabular-nums; }
+    @media (max-width: 840px) {
+      .intro { grid-template-columns: 170px minmax(0, 1fr); gap: 24px; }
+    }
+    @media (max-width: 650px) {
+      .shell { width: calc(100% - 36px); }
+      .masthead { flex-direction: column; align-items: flex-start; justify-content: center; gap: 5px; padding-block: 12px; }
+      nav ul { gap: 4px 15px; }
+      main { padding-top: 28px; }
+      .intro { grid-template-columns: 1fr; gap: 20px; }
+      .profile { display: grid; grid-template-columns: minmax(106px, 36%) 1fr; align-items: start; gap: 16px; }
+      .contacts { padding: 0; }
+      .projects { grid-template-columns: 1fr; }
+      .section { margin-top: 30px; }
+    }
+    .profile-details { min-width: 0; }
+    .profile-degree { margin-top: 12px; font-size: .98rem; font-weight: 700; }
+    .profile-affiliation { margin-top: 4px; color: var(--muted); font-size: .93rem; line-height: 1.45; }
+    @media (max-width: 650px) {
+      .profile-degree { margin-top: 0; }
+      .profile-details .contacts { margin-top: 9px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell masthead">
+      <a class="brand" href="/">Huizhou Yang</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="/" aria-current="page">About</a></li>
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/talks/">Talks</a></li>
+          <li><a href="/portfolio/">Projects</a></li>
+          <li><a href="/cv/">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <aside class="profile" aria-label="Profile and academic links">
+        <div class="portrait-frame">
+          <img class="portrait" src="https://www.ors.org/wp-content/uploads/2025/12/Huizhou-Yang-400x560.jpg" alt="ORS Harris Award portrait of Huizhou Yang">
+        </div>
+        <div class="profile-details">
+          <p class="profile-degree">Ph.D., Mechanical Engineering</p>
+          <p class="profile-affiliation">Center for Orthopaedic Biomechanics<br>University of Denver</p>
+  <ul class="contacts">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Denver</span></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:huizhou.yang@du.edu">Email</a></li>
+            <li><i class="fa-brands fa-twitter" aria-hidden="true"></i><a href="https://twitter.com/JACK_HY_YANG">Twitter</a></li>
+            <li><i class="fa-brands fa-facebook" aria-hidden="true"></i><a href="https://www.facebook.com/huizhou.yang.3">Facebook</a></li>
+            <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/huizhou-yang-184077234/">LinkedIn</a></li>
+            <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/yanghuizhou1122">GitHub</a></li>
+            <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><a href="https://scholar.google.com/citations?user=Q2jrgtoAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><i class="fa-brands fa-orcid" aria-hidden="true"></i><a href="https://orcid.org/0000-0002-7192-8274">ORCID</a></li>
+            <li><i class="fa-solid fa-file-pdf" aria-hidden="true"></i><a href="/files/CV_Jack_2026.pdf">CV (PDF)</a></li>
+          </ul>
+        </div>
+      </aside>
+      <div>
+        <h1>Huizhou (Jack) Yang</h1>
+        <p class="affiliation">Postdoctoral Fellow · <a href="https://ritchieschool.du.edu/research-innovation/biomedical-devices/center-orthopaedic-biomechanics">Center for Orthopaedic Biomechanics</a>, University of Denver</p>
+        <section class="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About Me</h2>
+          <p class="bio">My research in computational orthopaedic biomechanics explores how patient anatomy, soft tissues, and surgical decisions shape joint function after surgery. Recent studies examine how the hip capsule and surrounding muscles help resist dislocation after total hip replacement. CT-based virtual implantation maps the range of femoral head positions achievable with different stem and head combinations to inform implant selection and patient-specific surgical planning.</p>
+          <p class="bio">This work spans the hip, knee, and spine, combining computational modeling with experimental validation. Collaborations with clinicians and industry partners bring these methods to questions about implant performance, fixation, and the design and testing of new devices.</p>
+        </section>
+        <p class="award"><a href="https://www.ors.org/ors-harris-award/">2026 William H. Harris, MD Award</a> · Orthopaedic Research Society</p>
+        <section class="interests" aria-labelledby="interests-heading">
+          <h2 id="interests-heading">Research Interests</h2>
+          <ul class="tags">
+            <li>Computational orthopaedic biomechanics</li>
+            <li>Finite element model validation</li>
+            <li>Hip and knee arthroplasty</li>
+            <li>Hip stability and dislocation</li>
+            <li>Virtual implantation and surgical planning</li>
+            <li>Cementless implant fixation</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+    <section class="section" aria-labelledby="research-heading">
+      <div class="section-heading">
+        <h2 id="research-heading">Selected Research</h2>
+        <a href="/portfolio/">View all projects →</a>
+      </div>
+      <div class="projects">
+        <article class="card">
+          <img src="https://yanghuizhou1122.github.io/images/project-hipcapsule/cover.png" alt="Computational model of the hip capsule and surrounding muscles">
+          <div>
+            <h3><a href="/projects/hip-stability/">Hip stability after total hip arthroplasty</a></h3>
+            <p>A calibrated computational model quantifies how the hip capsule and surrounding muscles contribute to passive stability and examines the effect of implant alignment in positions associated with dislocation.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/research-redesign/virtual-implantation.webp" alt="Figure 2 from Yang et al., showing femoral stem placement and achievable femoral head center positions">
+          <div>
+            <h3><a href="/projects/virtual-implantation/">Virtual implantation for femoral stem selection</a></h3>
+            <p>A validated CT-based algorithm maps achievable femoral stem positions in total hip arthroplasty to quantify surgeon control and support patient-specific stem selection.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://yanghuizhou1122.github.io/images/project-1/cover.png" alt="Research figure from the cementless implant model validation project">
+          <div>
+            <h3><a href="https://yanghuizhou1122.github.io/portfolio/portfolio-6-model-validation/">Finite element evaluation of cementless fixation</a></h3>
+            <p>Experimentally validated finite element models estimate micromotion at the bone–implant interface to assess initial fixation after hip and knee arthroplasty.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="current-heading">
+      <div class="section-heading"><h2 id="current-heading">Current Research</h2></div>
+      <ul class="current">
+        <li>
+          <h3>Cervical spine modeling for implant development</h3>
+          <p>A cervical spine model supports biomechanical performance testing of existing devices and evaluation of new implant designs during development.</p>
+        </li>
+        <li>
+          <h3>Femoral stem coverage and surgeon control</h3>
+          <p>Virtual implantation compares coverage across femoral stem designs and quantifies the range of stem positions surgeons can achieve with each design.</p>
+        </li>
+        <li>
+          <h3>Biomechanical comparison of medial-pivot knee implants</h3>
+          <p>A lower-limb model compares knee kinematics, ligament elongation, and ligament forces across medial-pivot implant designs.</p>
+        </li>
+      </ul>
+    </section>
+    <section class="section" aria-labelledby="news-heading">
+      <div class="section-heading"><h2 id="news-heading">News</h2></div>
+      <ul class="news">
+        <li><time datetime="2026-09">Sep 2026</time><span>Served as an abstract reviewer for the 2027 ORS Annual Meeting.</span></li>
+        <li><time datetime="2026-06">Jun 2026</time><span>Published a paper in the <em>Journal of Biomechanics</em>.</span></li>
+        <li><time datetime="2026-03">Mar 2026</time><span>Named a <a href="https://www.ors.org/ors-new-investigator-recognition-awards/">New Investigator Recognition Award (NIRA) finalist</a> at the 2026 ORS Annual Meeting.</span></li>
+        <li><time datetime="2026-03">Mar 2026</time><span>Gave a podium presentation and a poster presentation at the 2026 ORS Annual Meeting.</span></li>
+        <li><time datetime="2025-12">Dec 2025</time><span><strong>Won the 2026 <a href="https://www.ors.org/ors-harris-award/">William H. Harris, MD Award</a></strong> from the Orthopaedic Research Society.</span></li>
+        <li><time datetime="2025-09">Sep 2025</time><span>Served as an abstract reviewer for the 2026 ORS Annual Meeting.</span></li>
+        <li><time datetime="2025-07">Jul 2025</time><span>Published a paper in the <em>Journal of Orthopaedic Research</em> (<a href="https://www.ors.org/ors-harris-award/">paper won the 2026 William H. Harris, MD Award</a>).</span></li>
+        <li><time datetime="2025-01">Jan 2025</time><span>Published a paper in the <em>Journal of Biomechanical Engineering</em>.</span></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

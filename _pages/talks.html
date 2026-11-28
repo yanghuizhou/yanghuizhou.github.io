@@ -1,16 +1,264 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: null
 permalink: /talks/
-author_profile: true
 ---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talks | Huizhou Yang</title>
+  <link rel="canonical" href="https://yanghuizhou1122.github.io/talks/">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #182829;
+      --muted: #475a59;
+      --accent: #07655b;
+      --line: #dbe5e1;
+      --wash: #f0f7f4;
+      --news-date: #a13e55;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: #fff;
+      line-height: 1.6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { color: #103e37; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-weight: 700; line-height: 1.15; }
+    h1 { font-size: clamp(2.35rem, 5vw, 3.75rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.85rem, 3vw, 2.35rem); letter-spacing: -.03em; }
+    h3 { font-size: 1.16rem; line-height: 1.32; }
+    ul { padding: 0; margin: 0; list-style: none; }
+    .shell { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .masthead { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-size: 1.2rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    nav a { color: var(--muted); font-size: 1rem; font-weight: 600; text-decoration: none; }
+    nav a[aria-current] { color: var(--accent); text-decoration: underline; }
+    main { padding-block: 54px 64px; }
+    .intro { display: grid; grid-template-columns: 232px minmax(0, 1fr); align-items: start; gap: 48px; }
+    .affiliation { margin-top: 12px; color: var(--muted); font-size: 1.06rem; }
+    .affiliation a { color: inherit; }
+    .about { margin-top: 21px; }
+    .about h2, .interests h2 { font-size: 1.2rem; line-height: 1.35; letter-spacing: 0; margin-bottom: 10px; }
+    .bio { max-width: 68ch; font-size: 1.125rem; line-height: 1.65; }
+    .bio + .bio { margin-top: 9px; }
+    .award { margin-top: 19px; border-left: 2px solid var(--accent); padding-left: 12px; color: var(--muted); font-size: 1rem; }
+    .award a { font-weight: 650; }
+    .interests { margin-top: 29px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tags li { padding: 4px 11px; border: 1px solid var(--line); border-radius: 4px; background: var(--wash); color: #244842; font-size: .9rem; }
+    .profile { margin: 0; }
+    .portrait-frame { position: relative; aspect-ratio: 6 / 7; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--wash); }
+    .portrait { position: absolute; display: block; width: 155%; height: auto; left: 59%; top: -18%; transform: translateX(-50%); }
+    .contacts { display: grid; gap: 5px; padding-top: 14px; font-size: .96rem; }
+    .contacts li { display: grid; grid-template-columns: 1.1rem minmax(0, 1fr); align-items: baseline; gap: 8px; }
+    .contacts i { text-align: center; color: var(--muted); font-size: .85em; }
+    .contacts a { color: inherit; width: fit-content; text-decoration: none; }
+    .contacts a:hover { text-decoration: underline; }
+    .section { margin-top: 44px; border-top: 1px solid var(--line); padding-top: 25px; }
+    .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 17px; }
+    .section-heading > a { font-size: .98rem; }
+    .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .card img { display: block; width: 100%; height: 156px; object-fit: contain; padding: 10px; background: #f5f8f7; border-bottom: 1px solid var(--line); }
+    .card div { padding: 15px 16px 17px; }
+    .card h3 a { color: var(--ink); text-decoration: none; }
+    .card h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .card p { margin-top: 7px; color: var(--muted); font-size: 1rem; }
+    .current { max-width: 76ch; }
+    .current li { padding-block: 14px; border-bottom: 1px solid var(--line); }
+    .current li:first-child { padding-top: 0; }
+    .current p { margin-top: 5px; color: var(--muted); font-size: 1.06rem; }
+    .news li { display: grid; grid-template-columns: 6rem 1fr; gap: 10px; padding-block: 9px; border-bottom: 1px solid var(--line); font-size: 1rem; }
+    .news time { color: var(--news-date); font-weight: 700; font-variant-numeric: tabular-nums; }
+    @media (max-width: 840px) {
+      .intro { grid-template-columns: 170px minmax(0, 1fr); gap: 24px; }
+    }
+    @media (max-width: 650px) {
+      .shell { width: calc(100% - 36px); }
+      .masthead { flex-direction: column; align-items: flex-start; justify-content: center; gap: 5px; padding-block: 12px; }
+      nav ul { gap: 4px 15px; }
+      main { padding-top: 28px; }
+      .intro { grid-template-columns: 1fr; gap: 20px; }
+      .profile { display: grid; grid-template-columns: minmax(106px, 36%) 1fr; align-items: start; gap: 16px; }
+      .contacts { padding: 0; }
+      .projects { grid-template-columns: 1fr; }
+      .section { margin-top: 30px; }
+    }
 
-{% if site.talkmap_link == true %}
+    .publication-content .section { margin-top: 29px; padding-top: 20px; }
+    .publication-content h2 { color: var(--accent); font-size: clamp(1.4rem, 3vw, 1.65rem); font-weight: 700; letter-spacing: -.015em; }
+    .publications h3 { color: var(--ink); font-size: 1.16rem; font-weight: 700; }
+    .publications li { padding-block: 16px; border-bottom: 1px solid var(--line); }
+    .publications p { color: var(--muted); margin-top: 5px; }
+    .publications a { font-size: .9rem; }
+    .scholar { display: inline-block; margin-left: 6px; padding: 0 7px; border: 1px solid var(--line); border-radius: 4px; background: var(--wash); text-decoration: none; }
+    .scholar:hover { text-decoration: underline; }
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+    .talks li { display: grid; grid-template-columns: 7.8rem minmax(0, 1fr); gap: 14px; }
+    .talks time { color: var(--news-date); font-weight: 700; font-variant-numeric: tabular-nums; }
+    .talks h3 a { color: inherit; font-size: inherit; text-decoration: none; }
+    .talks h3 a:hover { color: var(--accent); text-decoration: underline; }
+    @media (max-width: 740px) {
+      .talks li { grid-template-columns: 1fr; gap: 3px; }
+    }
+    .profile-details { min-width: 0; }
+    .profile-degree { margin-top: 12px; font-size: .98rem; font-weight: 700; }
+    .profile-affiliation { margin-top: 4px; color: var(--muted); font-size: .93rem; line-height: 1.45; }
+    @media (max-width: 650px) {
+      .profile-degree { margin-top: 0; }
+      .profile-details .contacts { margin-top: 9px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell masthead">
+      <a class="brand" href="/">Huizhou Yang</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="/">About</a></li>
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/talks/" aria-current="page">Talks</a></li>
+          <li><a href="/portfolio/">Projects</a></li>
+          <li><a href="/cv/">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <aside class="profile" aria-label="Profile and academic links">
+        <div class="portrait-frame">
+          <img class="portrait" src="https://www.ors.org/wp-content/uploads/2025/12/Huizhou-Yang-400x560.jpg" alt="ORS Harris Award portrait of Huizhou Yang">
+        </div>
+        <div class="profile-details">
+          <p class="profile-degree">Ph.D., Mechanical Engineering</p>
+          <p class="profile-affiliation">Center for Orthopaedic Biomechanics<br>University of Denver</p>
+  <ul class="contacts">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Denver</span></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:huizhou.yang@du.edu">Email</a></li>
+            <li><i class="fa-brands fa-twitter" aria-hidden="true"></i><a href="https://twitter.com/JACK_HY_YANG">Twitter</a></li>
+            <li><i class="fa-brands fa-facebook" aria-hidden="true"></i><a href="https://www.facebook.com/huizhou.yang.3">Facebook</a></li>
+            <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/huizhou-yang-184077234/">LinkedIn</a></li>
+            <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/yanghuizhou1122">GitHub</a></li>
+            <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><a href="https://scholar.google.com/citations?user=Q2jrgtoAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><i class="fa-brands fa-orcid" aria-hidden="true"></i><a href="https://orcid.org/0000-0002-7192-8274">ORCID</a></li>
+            <li><i class="fa-solid fa-file-pdf" aria-hidden="true"></i><a href="/files/CV_Jack_2026.pdf">CV (PDF)</a></li>
+          </ul>
+        </div>
+      </aside>
+    <div class="publication-content">
+      <h1>Talks</h1>
+      <section class="section" aria-labelledby="talks-heading">
+        <h2 id="talks-heading">Conference Presentations</h2>
+        <ul class="publications talks">
+          <li>
+            <time datetime="2026-12">Dec 2026</time>
+            <div>
+              <h3>Impact of Suboptimal Placement on Disc Arthroplasty Mechanics for Semi-Constrained and Fixed-Core Devices: A Finite Element Study</h3>
+              <p>54th CSRS Annual Meeting · Austin, TX</p>
+              <p><strong>Yang H</strong>, Kim KD, Rullkoetter PJ. Scheduled to be presented by Kee D. Kim, MD.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-03-28">Mar 28, 2026</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2026-03-28-talk-9">Hip Stability After Total Hip Arthroplasty: Quantifying Capsule and Passive Muscle Contributions</a></h3>
+              <p>2026 ORS Annual Meeting · Charlotte, NC</p>
+              <p><strong>Yang H</strong>, Colone K, Haas B, Myers CA, Rullkoetter PJ, Clary CW.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023-09">Sep 2023</time>
+            <div>
+              <h3><a href="/projects/hip-micromotion/">Impact of Design Factors on Implant Stability in Cementless Hip Revision Arthroplasty: Experimental-Computational Studies Evaluating Different Implant Designs</a></h3>
+              <p>34th ISTA Annual Congress · New York, NY</p>
+              <p><strong>Yang H</strong>, Fugit W, Rullkoetter PJ, Clary CW.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2022-09-01">Sep 1, 2022</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2022-09-01-talk-6">Evaluating the Initial Stability in Cementless Patellar Implant During a Single-Leg Lunge</a></h3>
+              <p>33rd ISTA Annual Congress · Maui, HI</p>
+              <p>Han X, <strong>Yang H</strong>, Navacchia A, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2022-09-01">Sep 1, 2022</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2022-09-01-talk-5">Drivers of Initial Stability in Cementless TKA: Isolating Effects of Tibiofemoral Articulation and Fixation Features from Current Implants</a></h3>
+              <p>33rd ISTA Annual Congress · Maui, HI</p>
+              <p><strong>Yang H</strong>, Behnam Y, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2020-02-08">Feb 8, 2020</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2020-02-08-talk-4">Impact of Alignment Variation and Activity on Tray–Bone Interface Micromotions in Cementless TKA</a></h3>
+              <p>2020 ORS Annual Meeting · Phoenix, AZ</p>
+              <p><strong>Yang H</strong>, Bayoglu R, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2019-10-05">Oct 5, 2019</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2019-10-05-talk-3">Validation of Model-Predicted Cementless Patella Displacements During Lunging</a></h3>
+              <p>32nd ISTA Annual Congress · Toronto, Canada</p>
+              <p>Han X, <strong>Yang H</strong>, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2019-10-05">Oct 5, 2019</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2019-10-05-talk-2">Impact of Surgical Alignment, Tray Material, PCL Condition, and Patient Anatomy on Proximal Tibial Strains After Cemented TKA</a></h3>
+              <p>32nd ISTA Annual Congress · Toronto, Canada</p>
+              <p><strong>Yang H</strong>, Bayoglu R, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2019-10-05">Oct 5, 2019</time>
+            <div>
+              <h3><a href="https://yanghuizhou1122.github.io/talks/2019-10-05-talk-1">Validation of Model-Predicted Proximal Tibial Displacement and Tray Micromotion in Cementless TKA</a></h3>
+              <p>32nd ISTA Annual Congress · Toronto, Canada</p>
+              <p><strong>Yang H</strong>, Bayoglu R, SharifiRavani M, Behnam Y, Navacchia A, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="section" aria-labelledby="posters-heading">
+        <h2 id="posters-heading">Poster Presentations</h2>
+        <ul class="publications talks">
+          <li>
+            <time datetime="2026-03">Mar 2026</time>
+            <div>
+              <h3><a href="https://www.ors.org/wp-content/uploads/AM26/1152.pdf">Validation of a Hip Stem Implantation Algorithm to Quantify Surgeon Control Over Anterior Femoral Offset</a></h3>
+              <p>2026 ORS Annual Meeting · Charlotte, NC</p>
+              <p><strong>Yang H</strong>, Mattei S, Han X, Myers CA, Rullkoetter PJ, Clary CW.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023-02">Feb 2023</time>
+            <div>
+              <h3><a href="https://www.ors.org/wp-content/uploads/2023/02/Index-and-Posters.pdf">Impact of Patient, Surgical, and Implant Design Factors on Implant–Bone Interface Micromotions in Cementless Unicompartmental Knee Replacement</a></h3>
+              <p>2023 ORS Annual Meeting · Dallas, TX</p>
+              <p><strong>Yang H</strong>, Marras D, Clary CW, Rullkoetter PJ.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+    </div>
+    </div>
+  </main>
+</body>
+</html>
